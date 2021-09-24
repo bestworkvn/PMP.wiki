@@ -1,1 +1,29 @@
-# Week1!
+# Getting started with the program!
+## Program and course overview
+![the six courses in the Google Project Management Certificate program](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/LP0RvQ5YSNC9Eb0OWMjQSg_51e457948a9a4a08ac878e8c4bb96610_course6overview_icons_1-2-.png?expiry=1632614400000&hmac=uk2cMwAxLLSnQ8MzjlAjUgpCUIsGLSPKPGjbNnL1XLU)
+
+## Introduce the course
+### Course objectives
+* Understand which types of jobs are suitable for you
+* Define key project management terms
+* Define roles and responsibilites
+* Discuss types of jobs you can pursue
+* Define project and project manager
+* Define project life cycle
+* Decribe organizational strucutres and cultures
+
+# Understanding the basics of project management
+## What is project management?
+* A project, is a unique endeavor, and usually includes a set of unique deliverables. It's also a temporary pursuit. It has a defined beginning and an end
+* Project management is the application of knowledge, skills, tools, and techniques to meet the project requirements and achieve the desired outcome
+## What does a project manager do?
+ Project managers usually follow a process that involves planning and organizing, managing tasks, budgeting, controlling costs and other factors. Everything they do helps make sure the project can be completed on time and on budget
+A project manager will create a project plan, which is a key part of project management. It helps set the tone of the project and keeps the team on pace and aligned. The project manager will also organize meetings and project documents.
+Once the project is underway, the project manager helps manage tasks for the team. When the team hits project milestones, they communicate the project progress to team members and/or customers
+The project manager has the responsibility to manage project costs and ensure the project stays within budget
+## Transferable project management skills
+Some skills you have applied in your life such as: to organize a party, we invite people, make a budget base on people,...
+## X: Path to becoming a project manager
+# Learning about careers in project management
+## From certificate to career success
+Project managers work in many industries. The skills project managers learn in one industry can be applied in others. Project managers tackle a variety of projects from start to finish
