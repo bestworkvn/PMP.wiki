@@ -27,3 +27,23 @@ Some skills you have applied in your life such as: to organize a party, we invit
 # Learning about careers in project management
 ## From certificate to career success
 Project managers work in many industries. The skills project managers learn in one industry can be applied in others. Project managers tackle a variety of projects from start to finish
+## Finding the perfect role
+Some duties:
+* Monthly status report
+* Implement new and necessary technologies
+* Tracking work plans and performance metrics
+* Assisting other members of the operational team
+* Ensuring timely reponses to requests for information
+# Introduction: Becoming an effective project manager
+## The value of a project manager
+Project managers shepherd projects from start to finish and serve as guides for their team, using their impeccable organizational and interpersonal skills every step of the way
+* Project managers add value to their teams and organizations through effective prioritization of tasks required to complete a project
+* Project managers use delegation to add value to their teams and organizations by matching tasks to individuals who can best complete the work
+* Project managers deliver value through effective communication, both with their team and with key stakeholders
+## This reading will focus on the main ways that project managers can add value to projects and impact organizations, which include: 
+* Focusing on the customer
+* Building a great team
+* Fostering relationships and communication
+* Managing the project
+* Breaking down barriers
+## Key project manager roles and responsibilities
