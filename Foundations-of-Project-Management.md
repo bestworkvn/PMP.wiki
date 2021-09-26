@@ -68,3 +68,18 @@ The main phases of a project are
 * Close the project
 # Analyzing the different project phases
 ## Initiating and planning
+Once your project is approved, you'll move into the second step of the project life cycle, which is to make a plan. In this phase, you'll create a budget and set the project schedule. You'll establish the project team and determine each person's roles and responsibilities
+## Executing 
+* Manage the progress
+* Communicate
+* Make adjustments
+## Closing
+* Ensure all tasks have been completed
+* Confirm acceptance of the project outcome
+* Reflect on lessions learn
+* Communicate results with stackholders
+* Celebrate completing the project
+## Introduction to project management methodologies
+A project management methodology is a set of guiding principles and processes for owning a project through its life cycle. The method can be linear (with one task completed before the next can begin) or iterative (with some tasks happening at the same time).
+
+
