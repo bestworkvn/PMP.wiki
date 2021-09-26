@@ -47,3 +47,24 @@ Project managers shepherd projects from start to finish and serve as guides for 
 * Managing the project
 * Breaking down barriers
 ## Key project manager roles and responsibilities
+ A cross-functional team includes team members who have different backgrounds, types of expertise, and job functions
+## The core skills of a project manager
+* Enabling decision-making
+* Communicating and escalating
+* Flexibility
+* Strong organizational skills
+As a project manager, having the flexibility and ability to handle ambiguity in a rapidly-changing business setting gives you an advantage. Mastering these competencies, along with enabling decision-making, effective communication skills, and strong organizational skills, will allow you to innovate and grow as a project manager and leader.
+## Leadership and team dynamics
+Interpersonal skills:
+* Communication
+* Negotiation
+* Conflict mediation
+* Understanding motivations
+# The project management life cycle and methodologies
+The main phases of a project are 
+* Initiate the project
+* Make a plan
+* Execute and complete tasks
+* Close the project
+# Analyzing the different project phases
+## Initiating and planning
